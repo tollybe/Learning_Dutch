@@ -17,7 +17,7 @@ Optimise in this order:
 
 | Existing activity | Treatment |
 | --- | --- |
-| 08:00 daily vocabulary reminder | Exactly one useful word **or established expression** with a natural example and one optional ~30-second task. On some days, reuse an older item in a new context instead of insisting on novelty. |
+| 08:00 daily vocabulary reminder | Exactly one useful word **or established expression** with a natural example and one optional ~30-second task. Prioritise new items (about six per week); reserve deliberate reviews for at most one featured day per week. Review older items mostly inside existing optional exercises and evening recall. |
 | Wednesday and Saturday short B1 practice | One realistic dialogue and one optional task; replace rather than stack the daily word's active challenge when they overlap. |
 | Sunday vocabulary archive | Continue the existing archive, with no extra learner work; verify GitHub updates before claiming the integration is reliable. |
 | Conversations with Daan, his parents and friends | Authentic, voluntary interactions. No planned quizzes or obligations for other people. |
@@ -52,11 +52,11 @@ Do **not** force every skill into every day. This table is for the tutor's longe
 
 ## Retrieval and spaced reuse without backlog
 
-- Daily novelty is motivating, but the tutor should sometimes select a previously encountered word, collocation or structure for **retrieval in a fresh situation**.
+- Expand the featured vocabulary by default; aim for six genuinely new B1/B2 words or collocations per seven days, with at most one deliberate featured review. Use the public vocabulary registry to avoid archive duplicates, plus recent lesson history for not-yet-archived items.
 - Prefer an initial question that lets the learner recall before revealing the model answer; provide the answer promptly if asked or when the learner is tired.
 - A correct answer with the target word visible is **prompted use**, not spontaneous mastery. An answer in an unexpected context provides stronger, but still limited, evidence.
 - Use small, opportunistic reviews rather than fixed numbers of repetitions or a failing-streak system.
-- Schedule no extra reminders for review.
+- Use the existing optional evening recall (21:30) for reviews; schedule no additional reminders.
 
 ## Default adaptive ChatGPT feedback
 
@@ -84,6 +84,8 @@ Every few weeks, **if invited**, offer a one-minute unprompted explanation or co
 At an optional monthly reflection ask only: “Still enjoyable?”, “Where was Dutch useful in real life?”, and “What is too much?” If learning becomes burdensome, remove features before adding any.
 
 The distinction between encountered, recognised, prompted, independent and delayed use is described in [QUALITY_AND_EVIDENCE.md](QUALITY_AND_EVIDENCE.md). Do not turn it into a numeric learner score without a validated assessment method.
+
+The [public vocabulary registry](VOCABULARY_REGISTRY.md) is an archive/novelty index, not a learner activity log or mastery record.
 
 ## Privacy and implementation boundaries
 

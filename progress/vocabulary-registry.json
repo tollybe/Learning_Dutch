@@ -1,0 +1,536 @@
+{
+  "schema_version": "1.0.0",
+  "source": "README.md",
+  "usage": "Novelty avoidance only; not a learner progress or mastery record",
+  "unique_archive_count": 61,
+  "entries": [
+    {
+      "number": 1,
+      "term": "uiteindelijk",
+      "key": "uiteindelijk",
+      "type": "Adverb",
+      "meaning": "eventually; ultimately"
+    },
+    {
+      "number": 2,
+      "term": "de omweg",
+      "key": "omweg",
+      "type": "Noun",
+      "meaning": "detour"
+    },
+    {
+      "number": 3,
+      "term": "beschikbaar",
+      "key": "beschikbaar",
+      "type": "Adjective",
+      "meaning": "available"
+    },
+    {
+      "number": 4,
+      "term": "doorgeven",
+      "key": "doorgeven",
+      "type": "Separable verb",
+      "meaning": "to pass on; let someone know"
+    },
+    {
+      "number": 5,
+      "term": "blijkbaar",
+      "key": "blijkbaar",
+      "type": "Adverb",
+      "meaning": "apparently"
+    },
+    {
+      "number": 6,
+      "term": "geschikt",
+      "key": "geschikt",
+      "type": "Adjective",
+      "meaning": "suitable"
+    },
+    {
+      "number": 7,
+      "term": "vermijden",
+      "key": "vermijden",
+      "type": "Verb",
+      "meaning": "to avoid"
+    },
+    {
+      "number": 8,
+      "term": "de aanleiding",
+      "key": "aanleiding",
+      "type": "Noun",
+      "meaning": "reason; trigger; occasion"
+    },
+    {
+      "number": 9,
+      "term": "voortaan",
+      "key": "voortaan",
+      "type": "Adverb",
+      "meaning": "from now on"
+    },
+    {
+      "number": 10,
+      "term": "betrouwbaar",
+      "key": "betrouwbaar",
+      "type": "Adjective",
+      "meaning": "reliable; trustworthy"
+    },
+    {
+      "number": 11,
+      "term": "afkoelen",
+      "key": "afkoelen",
+      "type": "Separable verb",
+      "meaning": "to cool down"
+    },
+    {
+      "number": 12,
+      "term": "het overleg",
+      "key": "overleg",
+      "type": "Noun",
+      "meaning": "consultation; meeting"
+    },
+    {
+      "number": 13,
+      "term": "onderweg",
+      "key": "onderweg",
+      "type": "Adverb",
+      "meaning": "on the way"
+    },
+    {
+      "number": 14,
+      "term": "benieuwd",
+      "key": "benieuwd",
+      "type": "Adjective",
+      "meaning": "curious"
+    },
+    {
+      "number": 15,
+      "term": "regelen",
+      "key": "regelen",
+      "type": "Verb",
+      "meaning": "to arrange; take care of"
+    },
+    {
+      "number": 16,
+      "term": "de omgeving",
+      "key": "omgeving",
+      "type": "Noun",
+      "meaning": "surroundings; environment"
+    },
+    {
+      "number": 17,
+      "term": "overigens",
+      "key": "overigens",
+      "type": "Adverb",
+      "meaning": "incidentally; by the way"
+    },
+    {
+      "number": 18,
+      "term": "duidelijk",
+      "key": "duidelijk",
+      "type": "Adjective",
+      "meaning": "clear; obvious"
+    },
+    {
+      "number": 19,
+      "term": "uitstellen",
+      "key": "uitstellen",
+      "type": "Separable verb",
+      "meaning": "to postpone"
+    },
+    {
+      "number": 20,
+      "term": "de gewoonte",
+      "key": "gewoonte",
+      "type": "Noun",
+      "meaning": "habit"
+    },
+    {
+      "number": 21,
+      "term": "namelijk",
+      "key": "namelijk",
+      "type": "Adverb",
+      "meaning": "namely; because, you see"
+    },
+    {
+      "number": 22,
+      "term": "opgelucht",
+      "key": "opgelucht",
+      "type": "Adjective",
+      "meaning": "relieved"
+    },
+    {
+      "number": 23,
+      "term": "overwegen",
+      "key": "overwegen",
+      "type": "Verb",
+      "meaning": "to consider"
+    },
+    {
+      "number": 24,
+      "term": "de voorkeur",
+      "key": "voorkeur",
+      "type": "Noun",
+      "meaning": "preference"
+    },
+    {
+      "number": 25,
+      "term": "doorgaans",
+      "key": "doorgaans",
+      "type": "Adverb",
+      "meaning": "generally; usually"
+    },
+    {
+      "number": 26,
+      "term": "behulpzaam",
+      "key": "behulpzaam",
+      "type": "Adjective",
+      "meaning": "helpful"
+    },
+    {
+      "number": 27,
+      "term": "afspreken",
+      "key": "afspreken",
+      "type": "Separable verb",
+      "meaning": "to arrange; agree; meet up"
+    },
+    {
+      "number": 28,
+      "term": "de gelegenheid",
+      "key": "gelegenheid",
+      "type": "Noun",
+      "meaning": "opportunity; occasion"
+    },
+    {
+      "number": 29,
+      "term": "desondanks",
+      "key": "desondanks",
+      "type": "Adverb",
+      "meaning": "nevertheless; despite that"
+    },
+    {
+      "number": 30,
+      "term": "redelijk",
+      "key": "redelijk",
+      "type": "Adjective/adverb",
+      "meaning": "reasonable; fairly"
+    },
+    {
+      "number": 31,
+      "term": "opvallen",
+      "key": "opvallen",
+      "type": "Separable verb",
+      "meaning": "to stand out; be noticeable"
+    },
+    {
+      "number": 32,
+      "term": "de tegenvaller",
+      "key": "tegenvaller",
+      "type": "Noun",
+      "meaning": "setback; disappointment"
+    },
+    {
+      "number": 33,
+      "term": "weliswaar",
+      "key": "weliswaar",
+      "type": "Adverb",
+      "meaning": "admittedly; it is true that"
+    },
+    {
+      "number": 34,
+      "term": "verstandig",
+      "key": "verstandig",
+      "type": "Adjective",
+      "meaning": "sensible; wise"
+    },
+    {
+      "number": 35,
+      "term": "aangeven",
+      "key": "aangeven",
+      "type": "Separable verb",
+      "meaning": "to indicate; report; hand over"
+    },
+    {
+      "number": 36,
+      "term": "de aanpak",
+      "key": "aanpak",
+      "type": "Noun",
+      "meaning": "approach; method"
+    },
+    {
+      "number": 37,
+      "term": "voorlopig",
+      "key": "voorlopig",
+      "type": "Adverb",
+      "meaning": "for now; provisionally"
+    },
+    {
+      "number": 38,
+      "term": "de bijdrage",
+      "key": "bijdrage",
+      "type": "Noun",
+      "meaning": "contribution"
+    },
+    {
+      "number": 39,
+      "term": "tegenkomen",
+      "key": "tegenkomen",
+      "type": "Separable verb",
+      "meaning": "to encounter; run into"
+    },
+    {
+      "number": 40,
+      "term": "zorgvuldig",
+      "key": "zorgvuldig",
+      "type": "Adjective",
+      "meaning": "careful; thorough"
+    },
+    {
+      "number": 41,
+      "term": "nauwelijks",
+      "key": "nauwelijks",
+      "type": "Adverb",
+      "meaning": "hardly; barely"
+    },
+    {
+      "number": 42,
+      "term": "de rekening",
+      "key": "rekening",
+      "type": "Noun",
+      "meaning": "bill; invoice; account"
+    },
+    {
+      "number": 43,
+      "term": "uitzoeken",
+      "key": "uitzoeken",
+      "type": "Separable verb",
+      "meaning": "to figure out; investigate; select"
+    },
+    {
+      "number": 44,
+      "term": "ingewikkeld",
+      "key": "ingewikkeld",
+      "type": "Adjective",
+      "meaning": "complicated; complex"
+    },
+    {
+      "number": 45,
+      "term": "aanvankelijk",
+      "key": "aanvankelijk",
+      "type": "Adverb",
+      "meaning": "initially; at first"
+    },
+    {
+      "number": 46,
+      "term": "de uitzondering",
+      "key": "uitzondering",
+      "type": "Noun",
+      "meaning": "exception"
+    },
+    {
+      "number": 47,
+      "term": "aanraden",
+      "key": "aanraden",
+      "type": "Separable verb",
+      "meaning": "to recommend"
+    },
+    {
+      "number": 48,
+      "term": "afhankelijk",
+      "key": "afhankelijk",
+      "type": "Adjective",
+      "meaning": "dependent"
+    },
+    {
+      "number": 49,
+      "term": "tegelijkertijd",
+      "key": "tegelijkertijd",
+      "type": "Adverb",
+      "meaning": "simultaneously"
+    },
+    {
+      "number": 50,
+      "term": "de behoefte",
+      "key": "behoefte",
+      "type": "Noun",
+      "meaning": "need; desire"
+    },
+    {
+      "number": 51,
+      "term": "bijhouden",
+      "key": "bijhouden",
+      "type": "Separable verb",
+      "meaning": "to keep track of; keep up with"
+    },
+    {
+      "number": 52,
+      "term": "haalbaar",
+      "key": "haalbaar",
+      "type": "Adjective",
+      "meaning": "feasible; achievable"
+    },
+    {
+      "number": 53,
+      "term": "geleidelijk",
+      "key": "geleidelijk",
+      "type": "Adverb",
+      "meaning": "gradually"
+    },
+    {
+      "number": 54,
+      "term": "de vertraging",
+      "key": "vertraging",
+      "type": "Noun",
+      "meaning": "delay"
+    },
+    {
+      "number": 55,
+      "term": "meevallen",
+      "key": "meevallen",
+      "type": "Separable verb",
+      "meaning": "to be better or less serious than expected"
+    },
+    {
+      "number": 56,
+      "term": "tevreden",
+      "key": "tevreden",
+      "type": "Adjective",
+      "meaning": "satisfied; content"
+    },
+    {
+      "number": 57,
+      "term": "ergens tegenop zien",
+      "key": "ergens tegenop zien",
+      "type": "Expression",
+      "meaning": "to dread something; not look forward to something"
+    },
+    {
+      "number": 58,
+      "term": "rekening houden met",
+      "key": "rekening houden met",
+      "type": "Expression",
+      "meaning": "to take into account; consider"
+    },
+    {
+      "number": 59,
+      "term": "het komt erop neer dat",
+      "key": "komt erop neer dat",
+      "type": "Expression",
+      "meaning": "the bottom line is that; it boils down to"
+    },
+    {
+      "number": 60,
+      "term": "ergens aan toe zijn",
+      "key": "ergens aan toe zijn",
+      "type": "Expression",
+      "meaning": "to be ready for; really need something"
+    },
+    {
+      "number": 61,
+      "term": "ergens van bijkomen",
+      "key": "ergens van bijkomen",
+      "type": "Expression",
+      "meaning": "to recover from something; catch one’s breath"
+    }
+  ],
+  "weekly_archive": [
+    {
+      "week": "2–8 November 2026",
+      "term": "de behoefte",
+      "key": "behoefte",
+      "type": "Noun",
+      "meaning": "need / desire"
+    },
+    {
+      "week": "2–8 November 2026",
+      "term": "bijhouden",
+      "key": "bijhouden",
+      "type": "Separable verb",
+      "meaning": "to keep track of / keep up with"
+    },
+    {
+      "week": "2–8 November 2026",
+      "term": "haalbaar",
+      "key": "haalbaar",
+      "type": "Adjective",
+      "meaning": "feasible / achievable"
+    },
+    {
+      "week": "2–8 November 2026",
+      "term": "geleidelijk",
+      "key": "geleidelijk",
+      "type": "Adverb",
+      "meaning": "gradually"
+    },
+    {
+      "week": "2–8 November 2026",
+      "term": "de vertraging",
+      "key": "vertraging",
+      "type": "Noun",
+      "meaning": "delay"
+    },
+    {
+      "week": "2–8 November 2026",
+      "term": "meevallen",
+      "key": "meevallen",
+      "type": "Separable verb",
+      "meaning": "to be better than expected"
+    },
+    {
+      "week": "2–8 November 2026",
+      "term": "tevreden",
+      "key": "tevreden",
+      "type": "Adjective",
+      "meaning": "satisfied / content"
+    },
+    {
+      "week": "9–15 November 2026",
+      "term": "desondanks",
+      "key": "desondanks",
+      "type": "Adverb",
+      "meaning": "nevertheless / despite that"
+    },
+    {
+      "week": "9–15 November 2026",
+      "term": "ergens tegenop zien",
+      "key": "ergens tegenop zien",
+      "type": "Expression",
+      "meaning": "to dread something / feel reluctant about it"
+    },
+    {
+      "week": "9–15 November 2026",
+      "term": "rekening houden met",
+      "key": "rekening houden met",
+      "type": "Expression",
+      "meaning": "to take into account / consider"
+    },
+    {
+      "week": "9–15 November 2026",
+      "term": "het komt erop neer dat",
+      "key": "komt erop neer dat",
+      "type": "Expression",
+      "meaning": "the bottom line is that / it boils down to"
+    },
+    {
+      "week": "9–15 November 2026",
+      "term": "ergens aan toe zijn",
+      "key": "ergens aan toe zijn",
+      "type": "Expression",
+      "meaning": "to be ready for / really need something"
+    },
+    {
+      "week": "9–15 November 2026",
+      "term": "ergens tegenop zien",
+      "key": "ergens tegenop zien",
+      "type": "Expression",
+      "meaning": "to dread something / not look forward to something"
+    },
+    {
+      "week": "9–15 November 2026",
+      "term": "ergens van bijkomen",
+      "key": "ergens van bijkomen",
+      "type": "Expression",
+      "meaning": "to recover from something / catch one’s breath"
+    }
+  ],
+  "weekly_items_not_in_numbered_archive": []
+}

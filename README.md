@@ -12,6 +12,7 @@ The daily word is enough: no catch-up homework. ChatGPT provides one optional se
 - [AI maintainer instructions](docs/AI_AGENT.md)
 - [Telemetry and private repo design](docs/TELEMETRY_AND_SYNC.md)
 - [ChatGPT ↔ GitHub automation plan](docs/CHATGPT_INTEGRATION.md)
+- [Vocabulary registry and novelty policy](docs/VOCABULARY_REGISTRY.md) (generated index in [JSON](progress/vocabulary-registry.json))
 
 ## Vocabulary archive
 

@@ -37,6 +37,8 @@ jobs:
         run: |
           python scripts/assess_project.py
           python scripts/update_status.py
+      - name: Ensure vocabulary registry matches the public archive
+        run: python scripts/vocabulary_registry.py --check
       - name: Run regression tests
         run: python -m unittest discover -s tests -v
       - name: Check generated status is internally consistent

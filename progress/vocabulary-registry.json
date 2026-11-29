@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "README.md",
   "usage": "Novelty avoidance only; not a learner progress or mastery record",
-  "unique_archive_count": 61,
+  "unique_archive_count": 64,
   "entries": [
     {
       "number": 1,
@@ -430,6 +430,27 @@
       "key": "ergens van bijkomen",
       "type": "Expression",
       "meaning": "to recover from something; catch one’s breath"
+    },
+    {
+      "number": 62,
+      "term": "afstemmen (op/met)",
+      "key": "afstemmen (op/met)",
+      "type": "Verb",
+      "meaning": "to coordinate; align; tailor"
+    },
+    {
+      "number": 63,
+      "term": "gaandeweg",
+      "key": "gaandeweg",
+      "type": "Adverb",
+      "meaning": "gradually; as you go along"
+    },
+    {
+      "number": 64,
+      "term": "ergens werk van maken",
+      "key": "ergens werk van maken",
+      "type": "Expression",
+      "meaning": "to take action on something; make a serious effort"
     }
   ],
   "weekly_archive": [
@@ -530,6 +551,48 @@
       "key": "ergens van bijkomen",
       "type": "Expression",
       "meaning": "to recover from something / catch one’s breath"
+    },
+    {
+      "week": "23–29 November 2026",
+      "term": "rekening houden met",
+      "key": "rekening houden met",
+      "type": "Expression (review)",
+      "meaning": "to take into account / consider"
+    },
+    {
+      "week": "23–29 November 2026",
+      "term": "afstemmen (op/met)",
+      "key": "afstemmen (op/met)",
+      "type": "Verb",
+      "meaning": "to coordinate / align / tailor"
+    },
+    {
+      "week": "23–29 November 2026",
+      "term": "rekening houden met",
+      "key": "rekening houden met",
+      "type": "Expression (review)",
+      "meaning": "to take into account / bear in mind"
+    },
+    {
+      "week": "23–29 November 2026",
+      "term": "gaandeweg",
+      "key": "gaandeweg",
+      "type": "Adverb",
+      "meaning": "gradually / as you go along"
+    },
+    {
+      "week": "23–29 November 2026",
+      "term": "ergens tegenop zien",
+      "key": "ergens tegenop zien",
+      "type": "Expression (review)",
+      "meaning": "to dread something / feel apprehensive about it"
+    },
+    {
+      "week": "23–29 November 2026",
+      "term": "ergens werk van maken",
+      "key": "ergens werk van maken",
+      "type": "Expression",
+      "meaning": "to take action on something / make a serious effort"
     }
   ],
   "weekly_items_not_in_numbered_archive": []

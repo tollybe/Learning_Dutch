@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "README.md",
   "usage": "Novelty avoidance only; not a learner progress or mastery record",
-  "unique_archive_count": 61,
+  "unique_archive_count": 66,
   "entries": [
     {
       "number": 1,
@@ -430,6 +430,41 @@
       "key": "ergens van bijkomen",
       "type": "Expression",
       "meaning": "to recover from something; catch one’s breath"
+    },
+    {
+      "number": 62,
+      "term": "ergens werk van maken",
+      "key": "ergens werk van maken",
+      "type": "Expression",
+      "meaning": "to take something seriously and actively do something about it"
+    },
+    {
+      "number": 63,
+      "term": "voor de hand liggen",
+      "key": "voor de hand liggen",
+      "type": "Expression",
+      "meaning": "to be obvious; to be the logical choice"
+    },
+    {
+      "number": 64,
+      "term": "ergens op terugkomen",
+      "key": "ergens op terugkomen",
+      "type": "Expression",
+      "meaning": "to come back to; revisit a topic"
+    },
+    {
+      "number": 65,
+      "term": "iets over het hoofd zien",
+      "key": "iets over het hoofd zien",
+      "type": "Expression",
+      "meaning": "to overlook; miss something"
+    },
+    {
+      "number": 66,
+      "term": "achteraf",
+      "key": "achteraf",
+      "type": "Adverb",
+      "meaning": "afterwards; in hindsight"
     }
   ],
   "weekly_archive": [
@@ -530,6 +565,55 @@
       "key": "ergens van bijkomen",
       "type": "Expression",
       "meaning": "to recover from something / catch one’s breath"
+    },
+    {
+      "week": "30 November–6 December 2026",
+      "term": "ergens werk van maken",
+      "key": "ergens werk van maken",
+      "type": "Expression",
+      "meaning": "to take something seriously and actively do something about it"
+    },
+    {
+      "week": "30 November–6 December 2026",
+      "term": "voor de hand liggen",
+      "key": "voor de hand liggen",
+      "type": "Expression",
+      "meaning": "to be obvious / the logical choice"
+    },
+    {
+      "week": "30 November–6 December 2026",
+      "term": "ergens werk van maken",
+      "key": "ergens werk van maken",
+      "type": "Expression",
+      "meaning": "to make a real effort of something / take action on it"
+    },
+    {
+      "week": "30 November–6 December 2026",
+      "term": "ergens op terugkomen",
+      "key": "ergens op terugkomen",
+      "type": "Expression",
+      "meaning": "to return to something later / revisit a topic"
+    },
+    {
+      "week": "30 November–6 December 2026",
+      "term": "iets over het hoofd zien",
+      "key": "iets over het hoofd zien",
+      "type": "Expression",
+      "meaning": "to overlook / miss something"
+    },
+    {
+      "week": "30 November–6 December 2026",
+      "term": "ergens op terugkomen",
+      "key": "ergens op terugkomen",
+      "type": "Verbal expression",
+      "meaning": "to come back to / revisit a topic"
+    },
+    {
+      "week": "30 November–6 December 2026",
+      "term": "achteraf",
+      "key": "achteraf",
+      "type": "Adverb",
+      "meaning": "afterwards / in hindsight"
     }
   ],
   "weekly_items_not_in_numbered_archive": []

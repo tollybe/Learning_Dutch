@@ -80,6 +80,12 @@ The daily word is enough: no catch-up homework. ChatGPT provides one optional se
 | 60 | **ergens aan toe zijn** | Expression | to be ready for; really need something |
 | 61 | **ergens van bijkomen** | Expression | to recover from something; catch one’s breath |
 
+| 62 | **ergens werk van maken** | Expression | to take something seriously and actively do something about it |
+| 63 | **voor de hand liggen** | Expression | to be obvious; to be the logical choice |
+| 64 | **ergens op terugkomen** | Expression | to come back to; revisit a topic |
+| 65 | **iets over het hoofd zien** | Expression | to overlook; miss something |
+| 66 | **achteraf** | Adverb | afterwards; in hindsight |
+
 ## Weekly tables
 
 ### 2–8 November 2026
@@ -105,3 +111,15 @@ The daily word is enough: no catch-up homework. ChatGPT provides one optional se
 | **ergens aan toe zijn** | Expression | to be ready for / really need something |
 | **ergens tegenop zien** | Expression | to dread something / not look forward to something |
 | **ergens van bijkomen** | Expression | to recover from something / catch one’s breath |
+
+### 30 November–6 December 2026
+
+| Word | Type | Meaning |
+|---|---|---|
+| **ergens werk van maken** | Expression | to take something seriously and actively do something about it |
+| **voor de hand liggen** | Expression | to be obvious / the logical choice |
+| **ergens werk van maken** | Expression | to make a real effort of something / take action on it |
+| **ergens op terugkomen** | Expression | to return to something later / revisit a topic |
+| **iets over het hoofd zien** | Expression | to overlook / miss something |
+| **ergens op terugkomen** | Verbal expression | to come back to / revisit a topic |
+| **achteraf** | Adverb | afterwards / in hindsight |

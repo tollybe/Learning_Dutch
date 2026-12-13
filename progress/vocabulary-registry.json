@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "README.md",
   "usage": "Novelty avoidance only; not a learner progress or mastery record",
-  "unique_archive_count": 66,
+  "unique_archive_count": 72,
   "entries": [
     {
       "number": 1,
@@ -465,6 +465,48 @@
       "key": "achteraf",
       "type": "Adverb",
       "meaning": "afterwards; in hindsight"
+    },
+    {
+      "number": 67,
+      "term": "onder de knie krijgen",
+      "key": "onder de knie krijgen",
+      "type": "Expression",
+      "meaning": "to get the hang of; master"
+    },
+    {
+      "number": 68,
+      "term": "ergens tegenaan lopen",
+      "key": "ergens tegenaan lopen",
+      "type": "Expression",
+      "meaning": "to encounter a problem or difficulty"
+    },
+    {
+      "number": 69,
+      "term": "iets afbakenen",
+      "key": "iets afbakenen",
+      "type": "Separable verb",
+      "meaning": "to define or delimit the scope of something"
+    },
+    {
+      "number": 70,
+      "term": "iets in kaart brengen",
+      "key": "iets in kaart brengen",
+      "type": "Verbal expression",
+      "meaning": "to map out; systematically identify"
+    },
+    {
+      "number": 71,
+      "term": "opties tegen elkaar afwegen",
+      "key": "opties tegen elkaar afwegen",
+      "type": "Verbal expression",
+      "meaning": "to weigh options against each other"
+    },
+    {
+      "number": 72,
+      "term": "de knoop doorhakken",
+      "key": "knoop doorhakken",
+      "type": "Expression",
+      "meaning": "to make a final decision"
     }
   ],
   "weekly_archive": [
@@ -614,6 +656,55 @@
       "key": "achteraf",
       "type": "Adverb",
       "meaning": "afterwards / in hindsight"
+    },
+    {
+      "week": "7–13 December 2026",
+      "term": "onder de knie krijgen",
+      "key": "onder de knie krijgen",
+      "type": "Expression",
+      "meaning": "to get the hang of / master"
+    },
+    {
+      "week": "7–13 December 2026",
+      "term": "ergens werk van maken",
+      "key": "ergens werk van maken",
+      "type": "Expression (review)",
+      "meaning": "to make a serious effort / take concrete action"
+    },
+    {
+      "week": "7–13 December 2026",
+      "term": "ergens tegenaan lopen",
+      "key": "ergens tegenaan lopen",
+      "type": "Expression",
+      "meaning": "to encounter a problem or difficulty"
+    },
+    {
+      "week": "7–13 December 2026",
+      "term": "iets afbakenen",
+      "key": "iets afbakenen",
+      "type": "Separable verb",
+      "meaning": "to define / delimit the scope of something"
+    },
+    {
+      "week": "7–13 December 2026",
+      "term": "iets in kaart brengen",
+      "key": "iets in kaart brengen",
+      "type": "Verbal expression",
+      "meaning": "to map out / systematically identify"
+    },
+    {
+      "week": "7–13 December 2026",
+      "term": "opties tegen elkaar afwegen",
+      "key": "opties tegen elkaar afwegen",
+      "type": "Verbal expression",
+      "meaning": "to weigh options against each other"
+    },
+    {
+      "week": "7–13 December 2026",
+      "term": "de knoop doorhakken",
+      "key": "knoop doorhakken",
+      "type": "Expression",
+      "meaning": "to make a final decision"
     }
   ],
   "weekly_items_not_in_numbered_archive": []

@@ -93,6 +93,14 @@ The daily word is enough: no catch-up homework. ChatGPT provides one optional se
 | 71 | **opties tegen elkaar afwegen** | Verbal expression | to weigh options against each other |
 | 72 | **de knoop doorhakken** | Expression | to make a final decision |
 
+| 73 | **de tegemoetkoming** | Noun | contribution towards costs; allowance |
+| 74 | **onopgemerkt** | Adjective/adverb | unnoticed |
+| 75 | **erbij inschieten** | Verbal expression | to fall by the wayside; not get around to something |
+| 76 | **een slag om de arm houden** | Verbal expression | to leave oneself some wiggle room; hedge |
+| 77 | **op voorhand** | Adverbial phrase | beforehand; in advance |
+| 78 | **uit de voeten kunnen met** | Verbal expression | to be able to manage or work with something |
+| 79 | **uitkomst bieden** | Verbal expression | to offer a solution or way out |
+
 ## Weekly tables
 
 ### 2–8 November 2026
@@ -142,3 +150,14 @@ The daily word is enough: no catch-up homework. ChatGPT provides one optional se
 | **iets in kaart brengen** | Verbal expression | to map out / systematically identify |
 | **opties tegen elkaar afwegen** | Verbal expression | to weigh options against each other |
 | **de knoop doorhakken** | Expression | to make a final decision |
+### 14–20 December 2026
+
+| Word | Type | Meaning |
+|---|---|---|
+| **de tegemoetkoming** | Noun | contribution towards costs / allowance |
+| **onopgemerkt** | Adjective/adverb | unnoticed |
+| **erbij inschieten** | Verbal expression | to fall by the wayside / not get around to something |
+| **een slag om de arm houden** | Verbal expression | to leave oneself some wiggle room / hedge |
+| **op voorhand** | Adverbial phrase | beforehand / in advance |
+| **uit de voeten kunnen met** | Verbal expression | to be able to manage or work with something |
+| **uitkomst bieden** | Verbal expression | to offer a solution or way out |

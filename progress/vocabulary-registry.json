@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "README.md",
   "usage": "Novelty avoidance only; not a learner progress or mastery record",
-  "unique_archive_count": 72,
+  "unique_archive_count": 79,
   "entries": [
     {
       "number": 1,
@@ -507,6 +507,55 @@
       "key": "knoop doorhakken",
       "type": "Expression",
       "meaning": "to make a final decision"
+    },
+    {
+      "number": 73,
+      "term": "de tegemoetkoming",
+      "key": "tegemoetkoming",
+      "type": "Noun",
+      "meaning": "contribution towards costs; allowance"
+    },
+    {
+      "number": 74,
+      "term": "onopgemerkt",
+      "key": "onopgemerkt",
+      "type": "Adjective/adverb",
+      "meaning": "unnoticed"
+    },
+    {
+      "number": 75,
+      "term": "erbij inschieten",
+      "key": "erbij inschieten",
+      "type": "Verbal expression",
+      "meaning": "to fall by the wayside; not get around to something"
+    },
+    {
+      "number": 76,
+      "term": "een slag om de arm houden",
+      "key": "slag om de arm houden",
+      "type": "Verbal expression",
+      "meaning": "to leave oneself some wiggle room; hedge"
+    },
+    {
+      "number": 77,
+      "term": "op voorhand",
+      "key": "op voorhand",
+      "type": "Adverbial phrase",
+      "meaning": "beforehand; in advance"
+    },
+    {
+      "number": 78,
+      "term": "uit de voeten kunnen met",
+      "key": "uit de voeten kunnen met",
+      "type": "Verbal expression",
+      "meaning": "to be able to manage or work with something"
+    },
+    {
+      "number": 79,
+      "term": "uitkomst bieden",
+      "key": "uitkomst bieden",
+      "type": "Verbal expression",
+      "meaning": "to offer a solution or way out"
     }
   ],
   "weekly_archive": [
@@ -705,6 +754,55 @@
       "key": "knoop doorhakken",
       "type": "Expression",
       "meaning": "to make a final decision"
+    },
+    {
+      "week": "14–20 December 2026",
+      "term": "de tegemoetkoming",
+      "key": "tegemoetkoming",
+      "type": "Noun",
+      "meaning": "contribution towards costs / allowance"
+    },
+    {
+      "week": "14–20 December 2026",
+      "term": "onopgemerkt",
+      "key": "onopgemerkt",
+      "type": "Adjective/adverb",
+      "meaning": "unnoticed"
+    },
+    {
+      "week": "14–20 December 2026",
+      "term": "erbij inschieten",
+      "key": "erbij inschieten",
+      "type": "Verbal expression",
+      "meaning": "to fall by the wayside / not get around to something"
+    },
+    {
+      "week": "14–20 December 2026",
+      "term": "een slag om de arm houden",
+      "key": "slag om de arm houden",
+      "type": "Verbal expression",
+      "meaning": "to leave oneself some wiggle room / hedge"
+    },
+    {
+      "week": "14–20 December 2026",
+      "term": "op voorhand",
+      "key": "op voorhand",
+      "type": "Adverbial phrase",
+      "meaning": "beforehand / in advance"
+    },
+    {
+      "week": "14–20 December 2026",
+      "term": "uit de voeten kunnen met",
+      "key": "uit de voeten kunnen met",
+      "type": "Verbal expression",
+      "meaning": "to be able to manage or work with something"
+    },
+    {
+      "week": "14–20 December 2026",
+      "term": "uitkomst bieden",
+      "key": "uitkomst bieden",
+      "type": "Verbal expression",
+      "meaning": "to offer a solution or way out"
     }
   ],
   "weekly_items_not_in_numbered_archive": []

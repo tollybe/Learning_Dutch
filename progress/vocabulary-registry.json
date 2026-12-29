@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "README.md",
   "usage": "Novelty avoidance only; not a learner progress or mastery record",
-  "unique_archive_count": 81,
+  "unique_archive_count": 88,
   "entries": [
     {
       "number": 1,
@@ -570,6 +570,55 @@
       "key": "uitkomst bieden",
       "type": "Verbal expression",
       "meaning": "to offer a solution or way out"
+    },
+    {
+      "number": 82,
+      "term": "met ingang van",
+      "key": "met ingang van",
+      "type": "Prepositional phrase",
+      "meaning": "effective from; starting on"
+    },
+    {
+      "number": 83,
+      "term": "zolang de voorraad strekt",
+      "key": "zolang de voorraad strekt",
+      "type": "Fixed expression",
+      "meaning": "while supplies last"
+    },
+    {
+      "number": 84,
+      "term": "de tochtstrip",
+      "key": "tochtstrip",
+      "type": "Noun",
+      "meaning": "draught-excluding strip; weatherstrip"
+    },
+    {
+      "number": 85,
+      "term": "iets voorschieten",
+      "key": "iets voorschieten",
+      "type": "Separable verb",
+      "meaning": "to pay upfront for someone, expecting repayment"
+    },
+    {
+      "number": 86,
+      "term": "ruimschoots",
+      "key": "ruimschoots",
+      "type": "Adverb",
+      "meaning": "amply; more than enough; by a wide margin"
+    },
+    {
+      "number": 87,
+      "term": "de ijzel",
+      "key": "ijzel",
+      "type": "Noun",
+      "meaning": "freezing rain; the thin layer of ice it leaves"
+    },
+    {
+      "number": 88,
+      "term": "uitlopen",
+      "key": "uitlopen",
+      "type": "Separable verb",
+      "meaning": "to run over; go on longer than planned"
     }
   ],
   "weekly_archive": [
@@ -859,6 +908,55 @@
       "key": "uitkomst bieden",
       "type": "Verbal expression",
       "meaning": "to offer a solution or way out"
+    },
+    {
+      "week": "21–27 December 2026",
+      "term": "met ingang van",
+      "key": "met ingang van",
+      "type": "Prepositional phrase",
+      "meaning": "effective from / starting on"
+    },
+    {
+      "week": "21–27 December 2026",
+      "term": "zolang de voorraad strekt",
+      "key": "zolang de voorraad strekt",
+      "type": "Fixed expression",
+      "meaning": "while supplies last"
+    },
+    {
+      "week": "21–27 December 2026",
+      "term": "de tochtstrip",
+      "key": "tochtstrip",
+      "type": "Noun",
+      "meaning": "draught-excluding strip / weatherstrip"
+    },
+    {
+      "week": "21–27 December 2026",
+      "term": "iets voorschieten",
+      "key": "iets voorschieten",
+      "type": "Separable verb",
+      "meaning": "to pay upfront for someone, expecting repayment"
+    },
+    {
+      "week": "21–27 December 2026",
+      "term": "ruimschoots",
+      "key": "ruimschoots",
+      "type": "Adverb",
+      "meaning": "amply / more than enough / by a wide margin"
+    },
+    {
+      "week": "21–27 December 2026",
+      "term": "de ijzel",
+      "key": "ijzel",
+      "type": "Noun",
+      "meaning": "freezing rain / the thin layer of ice it leaves"
+    },
+    {
+      "week": "21–27 December 2026",
+      "term": "uitlopen",
+      "key": "uitlopen",
+      "type": "Separable verb",
+      "meaning": "to run over / go on longer than planned"
     }
   ],
   "weekly_items_not_in_numbered_archive": []

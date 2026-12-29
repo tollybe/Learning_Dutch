@@ -100,6 +100,13 @@ The daily word is enough: no catch-up homework. ChatGPT provides one optional se
 | 79 | **op voorhand** | Adverbial phrase | beforehand; in advance |
 | 80 | **uit de voeten kunnen met** | Verbal expression | to be able to manage or work with something |
 | 81 | **uitkomst bieden** | Verbal expression | to offer a solution or way out |
+| 82 | **met ingang van** | Prepositional phrase | effective from; starting on |
+| 83 | **zolang de voorraad strekt** | Fixed expression | while supplies last |
+| 84 | **de tochtstrip** | Noun | draught-excluding strip; weatherstrip |
+| 85 | **iets voorschieten** | Separable verb | to pay upfront for someone, expecting repayment |
+| 86 | **ruimschoots** | Adverb | amply; more than enough; by a wide margin |
+| 87 | **de ijzel** | Noun | freezing rain; the thin layer of ice it leaves |
+| 88 | **uitlopen** | Separable verb | to run over; go on longer than planned |
 
 ## Weekly tables
 
@@ -175,3 +182,15 @@ _Coverage note: six featured deliveries could be verified; lesson records for 23
 | **op voorhand** | Adverbial phrase | beforehand / in advance |
 | **uit de voeten kunnen met** | Verbal expression | to be able to manage or work with something |
 | **uitkomst bieden** | Verbal expression | to offer a solution or way out |
+
+### 21–27 December 2026
+
+| Word | Type | Meaning |
+|---|---|---|
+| **met ingang van** | Prepositional phrase | effective from / starting on |
+| **zolang de voorraad strekt** | Fixed expression | while supplies last |
+| **de tochtstrip** | Noun | draught-excluding strip / weatherstrip |
+| **iets voorschieten** | Separable verb | to pay upfront for someone, expecting repayment |
+| **ruimschoots** | Adverb | amply / more than enough / by a wide margin |
+| **de ijzel** | Noun | freezing rain / the thin layer of ice it leaves |
+| **uitlopen** | Separable verb | to run over / go on longer than planned |

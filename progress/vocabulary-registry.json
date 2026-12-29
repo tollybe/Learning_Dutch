@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "README.md",
   "usage": "Novelty avoidance only; not a learner progress or mastery record",
-  "unique_archive_count": 79,
+  "unique_archive_count": 81,
   "entries": [
     {
       "number": 1,
@@ -433,125 +433,139 @@
     },
     {
       "number": 62,
-      "term": "ergens werk van maken",
-      "key": "ergens werk van maken",
-      "type": "Expression",
-      "meaning": "to take something seriously and actively do something about it"
+      "term": "afstemmen (op/met)",
+      "key": "afstemmen (op/met)",
+      "type": "Verb",
+      "meaning": "to coordinate; align; tailor"
     },
     {
       "number": 63,
+      "term": "gaandeweg",
+      "key": "gaandeweg",
+      "type": "Adverb",
+      "meaning": "gradually; as you go along"
+    },
+    {
+      "number": 64,
+      "term": "ergens werk van maken",
+      "key": "ergens werk van maken",
+      "type": "Expression",
+      "meaning": "to take action on something; make a serious effort"
+    },
+    {
+      "number": 65,
       "term": "voor de hand liggen",
       "key": "voor de hand liggen",
       "type": "Expression",
       "meaning": "to be obvious; to be the logical choice"
     },
     {
-      "number": 64,
+      "number": 66,
       "term": "ergens op terugkomen",
       "key": "ergens op terugkomen",
       "type": "Expression",
       "meaning": "to come back to; revisit a topic"
     },
     {
-      "number": 65,
+      "number": 67,
       "term": "iets over het hoofd zien",
       "key": "iets over het hoofd zien",
       "type": "Expression",
       "meaning": "to overlook; miss something"
     },
     {
-      "number": 66,
+      "number": 68,
       "term": "achteraf",
       "key": "achteraf",
       "type": "Adverb",
       "meaning": "afterwards; in hindsight"
     },
     {
-      "number": 67,
+      "number": 69,
       "term": "onder de knie krijgen",
       "key": "onder de knie krijgen",
       "type": "Expression",
       "meaning": "to get the hang of; master"
     },
     {
-      "number": 68,
+      "number": 70,
       "term": "ergens tegenaan lopen",
       "key": "ergens tegenaan lopen",
       "type": "Expression",
       "meaning": "to encounter a problem or difficulty"
     },
     {
-      "number": 69,
+      "number": 71,
       "term": "iets afbakenen",
       "key": "iets afbakenen",
       "type": "Separable verb",
       "meaning": "to define or delimit the scope of something"
     },
     {
-      "number": 70,
+      "number": 72,
       "term": "iets in kaart brengen",
       "key": "iets in kaart brengen",
       "type": "Verbal expression",
       "meaning": "to map out; systematically identify"
     },
     {
-      "number": 71,
+      "number": 73,
       "term": "opties tegen elkaar afwegen",
       "key": "opties tegen elkaar afwegen",
       "type": "Verbal expression",
       "meaning": "to weigh options against each other"
     },
     {
-      "number": 72,
+      "number": 74,
       "term": "de knoop doorhakken",
       "key": "knoop doorhakken",
       "type": "Expression",
       "meaning": "to make a final decision"
     },
     {
-      "number": 73,
+      "number": 75,
       "term": "de tegemoetkoming",
       "key": "tegemoetkoming",
       "type": "Noun",
       "meaning": "contribution towards costs; allowance"
     },
     {
-      "number": 74,
+      "number": 76,
       "term": "onopgemerkt",
       "key": "onopgemerkt",
       "type": "Adjective/adverb",
       "meaning": "unnoticed"
     },
     {
-      "number": 75,
+      "number": 77,
       "term": "erbij inschieten",
       "key": "erbij inschieten",
       "type": "Verbal expression",
       "meaning": "to fall by the wayside; not get around to something"
     },
     {
-      "number": 76,
+      "number": 78,
       "term": "een slag om de arm houden",
       "key": "slag om de arm houden",
       "type": "Verbal expression",
       "meaning": "to leave oneself some wiggle room; hedge"
     },
     {
-      "number": 77,
+      "number": 79,
       "term": "op voorhand",
       "key": "op voorhand",
       "type": "Adverbial phrase",
       "meaning": "beforehand; in advance"
     },
     {
-      "number": 78,
+      "number": 80,
       "term": "uit de voeten kunnen met",
       "key": "uit de voeten kunnen met",
       "type": "Verbal expression",
       "meaning": "to be able to manage or work with something"
     },
     {
-      "number": 79,
+      "number": 81,
       "term": "uitkomst bieden",
       "key": "uitkomst bieden",
       "type": "Verbal expression",
@@ -656,6 +670,48 @@
       "key": "ergens van bijkomen",
       "type": "Expression",
       "meaning": "to recover from something / catch one’s breath"
+    },
+    {
+      "week": "23–29 November 2026",
+      "term": "rekening houden met",
+      "key": "rekening houden met",
+      "type": "Expression (review)",
+      "meaning": "to take into account / consider"
+    },
+    {
+      "week": "23–29 November 2026",
+      "term": "afstemmen (op/met)",
+      "key": "afstemmen (op/met)",
+      "type": "Verb",
+      "meaning": "to coordinate / align / tailor"
+    },
+    {
+      "week": "23–29 November 2026",
+      "term": "rekening houden met",
+      "key": "rekening houden met",
+      "type": "Expression (review)",
+      "meaning": "to take into account / bear in mind"
+    },
+    {
+      "week": "23–29 November 2026",
+      "term": "gaandeweg",
+      "key": "gaandeweg",
+      "type": "Adverb",
+      "meaning": "gradually / as you go along"
+    },
+    {
+      "week": "23–29 November 2026",
+      "term": "ergens tegenop zien",
+      "key": "ergens tegenop zien",
+      "type": "Expression (review)",
+      "meaning": "to dread something / feel apprehensive about it"
+    },
+    {
+      "week": "23–29 November 2026",
+      "term": "ergens werk van maken",
+      "key": "ergens werk van maken",
+      "type": "Expression",
+      "meaning": "to take action on something / make a serious effort"
     },
     {
       "week": "30 November–6 December 2026",

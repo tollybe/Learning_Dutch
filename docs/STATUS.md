@@ -12,7 +12,7 @@ Verified: **4 / 5** · Needs review: **0** · Not evidenced: **1**
 
 - [x] **P0-01** Daily word habit exists (verified) — evidence: README.md (word archive); external daily reminder reported by learner
 - [x] **P0-02** Wed/Sat B1 practice exists (verified) — evidence: Established external practice schedule reported by learner
-- [x] **P0-03** 56 words documented in README (verified) — evidence: README.md: 81 numbered word entries (automated audit)
+- [x] **P0-03** 56 words documented in README (verified) — evidence: README.md: 88 numbered word entries (automated audit)
 - [x] **P0-04** Weekly 2–8 November archive exists (verified) — evidence: README.md: 2–8 November 2026 weekly archive (automated audit)
 - [ ] **P0-05** Verify Sunday GitHub archive reliability (not_evidenced)
 

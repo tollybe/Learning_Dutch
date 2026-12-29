@@ -83,6 +83,10 @@ The daily word is enough: no catch-up homework. ChatGPT provides one optional se
 | 62 | **afstemmen (op/met)** | Verb | to coordinate; align; tailor |
 | 63 | **gaandeweg** | Adverb | gradually; as you go along |
 | 64 | **ergens werk van maken** | Expression | to take action on something; make a serious effort |
+| 65 | **voor de hand liggen** | Expression | to be obvious; to be the logical choice |
+| 66 | **ergens op terugkomen** | Expression | to come back to; revisit a topic |
+| 67 | **iets over het hoofd zien** | Expression | to overlook; miss something |
+| 68 | **achteraf** | Adverb | afterwards; in hindsight |
 
 ## Weekly tables
 
@@ -122,3 +126,15 @@ _Coverage note: six featured deliveries could be verified; lesson records for 23
 | **gaandeweg** | Adverb | gradually / as you go along |
 | **ergens tegenop zien** | Expression (review) | to dread something / feel apprehensive about it |
 | **ergens werk van maken** | Expression | to take action on something / make a serious effort |
+
+### 30 November–6 December 2026
+
+| Word | Type | Meaning |
+|---|---|---|
+| **ergens werk van maken** | Expression | to take something seriously and actively do something about it |
+| **voor de hand liggen** | Expression | to be obvious / the logical choice |
+| **ergens werk van maken** | Expression | to make a real effort of something / take action on it |
+| **ergens op terugkomen** | Expression | to return to something later / revisit a topic |
+| **iets over het hoofd zien** | Expression | to overlook / miss something |
+| **ergens op terugkomen** | Verbal expression | to come back to / revisit a topic |
+| **achteraf** | Adverb | afterwards / in hindsight |

@@ -80,18 +80,19 @@ The daily word is enough: no catch-up homework. ChatGPT provides one optional se
 | 60 | **ergens aan toe zijn** | Expression | to be ready for; really need something |
 | 61 | **ergens van bijkomen** | Expression | to recover from something; catch one’s breath |
 
-| 62 | **ergens werk van maken** | Expression | to take something seriously and actively do something about it |
-| 63 | **voor de hand liggen** | Expression | to be obvious; to be the logical choice |
-| 64 | **ergens op terugkomen** | Expression | to come back to; revisit a topic |
-| 65 | **iets over het hoofd zien** | Expression | to overlook; miss something |
-| 66 | **achteraf** | Adverb | afterwards; in hindsight |
-
-| 67 | **onder de knie krijgen** | Expression | to get the hang of; master |
-| 68 | **ergens tegenaan lopen** | Expression | to encounter a problem or difficulty |
-| 69 | **iets afbakenen** | Separable verb | to define or delimit the scope of something |
-| 70 | **iets in kaart brengen** | Verbal expression | to map out; systematically identify |
-| 71 | **opties tegen elkaar afwegen** | Verbal expression | to weigh options against each other |
-| 72 | **de knoop doorhakken** | Expression | to make a final decision |
+| 62 | **afstemmen (op/met)** | Verb | to coordinate; align; tailor |
+| 63 | **gaandeweg** | Adverb | gradually; as you go along |
+| 64 | **ergens werk van maken** | Expression | to take action on something; make a serious effort |
+| 65 | **voor de hand liggen** | Expression | to be obvious; to be the logical choice |
+| 66 | **ergens op terugkomen** | Expression | to come back to; revisit a topic |
+| 67 | **iets over het hoofd zien** | Expression | to overlook; miss something |
+| 68 | **achteraf** | Adverb | afterwards; in hindsight |
+| 69 | **onder de knie krijgen** | Expression | to get the hang of; master |
+| 70 | **ergens tegenaan lopen** | Expression | to encounter a problem or difficulty |
+| 71 | **iets afbakenen** | Separable verb | to define or delimit the scope of something |
+| 72 | **iets in kaart brengen** | Verbal expression | to map out; systematically identify |
+| 73 | **opties tegen elkaar afwegen** | Verbal expression | to weigh options against each other |
+| 74 | **de knoop doorhakken** | Expression | to make a final decision |
 
 ## Weekly tables
 
@@ -118,6 +119,19 @@ The daily word is enough: no catch-up homework. ChatGPT provides one optional se
 | **ergens aan toe zijn** | Expression | to be ready for / really need something |
 | **ergens tegenop zien** | Expression | to dread something / not look forward to something |
 | **ergens van bijkomen** | Expression | to recover from something / catch one’s breath |
+
+### 23–29 November 2026
+
+_Coverage note: six featured deliveries could be verified; lesson records for 23, 26 and 27 November were inaccessible._
+
+| Word | Type | Meaning |
+|---|---|---|
+| **rekening houden met** | Expression (review) | to take into account / consider |
+| **afstemmen (op/met)** | Verb | to coordinate / align / tailor |
+| **rekening houden met** | Expression (review) | to take into account / bear in mind |
+| **gaandeweg** | Adverb | gradually / as you go along |
+| **ergens tegenop zien** | Expression (review) | to dread something / feel apprehensive about it |
+| **ergens werk van maken** | Expression | to take action on something / make a serious effort |
 
 ### 30 November–6 December 2026
 

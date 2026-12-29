@@ -93,6 +93,13 @@ The daily word is enough: no catch-up homework. ChatGPT provides one optional se
 | 72 | **iets in kaart brengen** | Verbal expression | to map out; systematically identify |
 | 73 | **opties tegen elkaar afwegen** | Verbal expression | to weigh options against each other |
 | 74 | **de knoop doorhakken** | Expression | to make a final decision |
+| 75 | **de tegemoetkoming** | Noun | contribution towards costs; allowance |
+| 76 | **onopgemerkt** | Adjective/adverb | unnoticed |
+| 77 | **erbij inschieten** | Verbal expression | to fall by the wayside; not get around to something |
+| 78 | **een slag om de arm houden** | Verbal expression | to leave oneself some wiggle room; hedge |
+| 79 | **op voorhand** | Adverbial phrase | beforehand; in advance |
+| 80 | **uit de voeten kunnen met** | Verbal expression | to be able to manage or work with something |
+| 81 | **uitkomst bieden** | Verbal expression | to offer a solution or way out |
 
 ## Weekly tables
 
@@ -156,3 +163,15 @@ _Coverage note: six featured deliveries could be verified; lesson records for 23
 | **iets in kaart brengen** | Verbal expression | to map out / systematically identify |
 | **opties tegen elkaar afwegen** | Verbal expression | to weigh options against each other |
 | **de knoop doorhakken** | Expression | to make a final decision |
+
+### 14–20 December 2026
+
+| Word | Type | Meaning |
+|---|---|---|
+| **de tegemoetkoming** | Noun | contribution towards costs / allowance |
+| **onopgemerkt** | Adjective/adverb | unnoticed |
+| **erbij inschieten** | Verbal expression | to fall by the wayside / not get around to something |
+| **een slag om de arm houden** | Verbal expression | to leave oneself some wiggle room / hedge |
+| **op voorhand** | Adverbial phrase | beforehand / in advance |
+| **uit de voeten kunnen met** | Verbal expression | to be able to manage or work with something |
+| **uitkomst bieden** | Verbal expression | to offer a solution or way out |
